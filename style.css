@@ -29,3 +29,4 @@ dialog{width:min(520px,100vw);height:100dvh;max-height:none;margin:0 0 0 auto;bo
 .brand{min-height:44px}.cara .act{margin-top:12px}.cara p,.g12>p{color:var(--mute)}.bl{margin-top:12px}.ganti{color:var(--mid)}.bawah{position:sticky;bottom:-26px;background:var(--card);padding:14px 0 20px}.row.k strong small{max-width:190px}
 @media(max-width:700px){.row.k strong small{max-width:140px}.cara .act button{flex:1;padding:8px 10px}.bl{display:grid;grid-template-columns:1fr 1fr}.bawah{bottom:-20px}}
 .act.bl{align-items:stretch}
+.lihat{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:4px;font-weight:500;font-size:15px}.lihat input{width:20px;height:20px;min-height:0;margin:0}
