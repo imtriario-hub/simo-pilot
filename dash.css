@@ -31,3 +31,12 @@ nav a{gap:8px}nav svg{width:18px;height:18px;flex:none;fill:none;stroke:currentC
 @media(max-width:1180px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:860px){#top{position:sticky}#bln{margin-left:auto;font-size:14px;padding:7px 10px}.who{margin-left:0}}@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}#kb{grid-template-columns:repeat(7,80vw)}}
 dialog label small{margin-top:7px;display:block}dialog .act .main{flex:1.7}
 @media(max-width:860px){#bln{flex:none;font-size:13px;padding:7px 9px}}@media(max-width:480px){.pita b{white-space:nowrap}.kbr button{display:block;margin:8px 0 0}dialog .act{flex-wrap:wrap}dialog .act button{flex:1 1 100%}dialog .act .main{order:-1}}
+.gd .p-x,.gd .p-n{grid-column:1/7}.gd .p-y{grid-column:7/-1;grid-row:span 2}.gd .p-n{align-self:stretch}
+.rcn{background:var(--soft);border-radius:9px;padding:13px 15px 15px;margin:14px 0}.rcn p{color:var(--mute);font-size:14px}.rcn label{margin-top:10px}
+#sama{margin-top:8px}dialog label.lihat{margin-top:14px}
+.dr{background:light-dark(#fde0dd,#4a1f1c);color:light-dark(#8f1d14,#ffb9b1);border-radius:5px;padding:2px 7px;font-weight:600}.kk b{display:block;margin-top:4px;font-size:13px}
+.rh{display:flex;gap:2px;height:26px;margin:2px 0 8px}.rh i{display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px;color:light-dark(#fff,#10130f);border-radius:4px}.rh .w-nul{color:#fff}
+.w-ok{background:var(--ok)}.w-mid{background:light-dark(#8a5a00,#a56d08)}.w-bad{background:var(--bad)}.w-nul{background:light-dark(#66707f,#596173)}
+.it.rc{display:grid;grid-template-columns:minmax(0,1fr) auto}.it.rc small{display:block}.it.rc strong{font-size:14px;max-width:110px;text-align:right}.s-tercapai{color:var(--ok)}.s-sebagian{color:light-dark(#8a5a00,#eeb14b)}.s-belum{color:var(--bad)}.s-nul{color:var(--mute)}
+.p-d>[data-ingat]{margin-top:14px}.pgt{border-top:1px solid var(--line);margin-top:20px;padding-top:4px}.pgt .act{margin-top:10px}.pgt .act>*{flex:1;text-align:center}.pgt textarea{font-size:16px}
+@media(max-width:1180px){.gd .p-x,.gd .p-y,.gd .p-n{grid-column:1/-1;grid-row:auto}}
