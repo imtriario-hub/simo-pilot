@@ -26,7 +26,7 @@ async function unduhFormulir(d) {
     const pilih = (q) => ({ type: 'list', allowBlank: true, formulae: ['"' + Object.values(q).join(',') + '"'], showErrorMessage: true, errorTitle: 'Pilihan', error: 'Pilih salah satu dari daftar.' });
     if (dulu) {
       const u = o.x.ukuran || dulu.ukuran, st = o.x.ukuran ? o.x.satuan : dulu.satuan; if (lalu) isian('j', HR[r?.janji], `Hasil dari langkah untuk ${nb(P)} di atas. Pilih dari daftar.`, { v: pilih(HR) });
-      if (u) isian('b', r?.sesudah, `${u}${st ? `, dalam ${st}` : ''}. ${dulu.sesudah != null ? `${nb(dulu.periode)}: ${sat(dulu.sesudah, st)}. ` : ''}${o.x.sasaran != null ? `Sasaran ${sat(o.x.sasaran, st)}.` : ''}`, { h: 32 });
+      if (u) isian('b', r?.sesudah, `${u}${st ? `, dalam ${st}` : ''}. ${dulu.sesudah != null && dulu.ukuran === u ? `${nb(dulu.periode)}: ${sat(dulu.sesudah, st)}. ` : ''}${o.x.sasaran != null ? `Sasaran ${sat(o.x.sasaran, st)}.` : ''}`, { h: 32 });
       isian('n', r?.kegiatan, 'Apa yang diubah supaya hasilnya lebih baik. Jika tidak ada, tulis: Tidak ada.', { h: 62 }); isian('r', r?.rencana || null, `Yang dikerjakan di ${nb(geser(P, 1))}.`, { h: 46 }); isian('bk', r?.bukti || null, 'Boleh kosong. Berkas bukti dilampirkan di web saat formulir ini di-upload.', { h: 32 });
       s.pageSetup = { orientation: 'landscape', fitToPage: true, fitToWidth: 1, fitToHeight: 1 }; return;
     }
